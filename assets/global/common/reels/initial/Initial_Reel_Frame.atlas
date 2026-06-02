@@ -1,0 +1,55 @@
+Initial_Reel_Frame.png
+size: 946, 605
+format: png
+filter: Linear, Linear
+repeat: none
+Reel_Frame_Top_Left
+  rotate: false
+  xy: 6, 6
+  size: 709, 327
+  orig: 709, 327
+  offset: 0, 0
+  index: -1
+Reel_Frame_Pole_Left
+  rotate: false
+  xy: 724, 6
+  size: 57, 549
+  orig: 57, 549
+  offset: 0, 0
+  index: -1
+Reel_Frame_Base_Left
+  rotate: false
+  xy: 6, 342
+  size: 632, 192
+  orig: 632, 192
+  offset: 0, 0
+  index: -1
+Golden_Ball
+  rotate: false
+  xy: 647, 342
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+Golden_Ball_Glow
+  rotate: false
+  xy: 647, 389
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+Lantern
+  rotate: false
+  xy: 790, 6
+  size: 150, 292
+  orig: 150, 292
+  offset: 0, 0
+  index: -1
+Lantern_Glow
+  rotate: false
+  xy: 790, 307
+  size: 150, 292
+  orig: 150, 292
+  offset: 0, 0
+  index: -1
+

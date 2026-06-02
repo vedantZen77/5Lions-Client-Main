@@ -1,0 +1,389 @@
+{
+    "skeleton": {
+        "hash": "uvad3HRloRCIltlUiuBShx78QSI",
+        "spine": "3.7.94",
+        "width": 626.83,
+        "height": 446.3,
+        "fps": 25,
+        "images": "./images/",
+        "audio": "D:/Test/Reel_v3"
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.25,
+            "scaleY": 0.25
+        },
+        {
+            "name": "Main",
+            "parent": "root"
+        },
+        {
+            "name": "Lantern",
+            "parent": "Main",
+            "x": -1099.15,
+            "y": 367.81
+        },
+        {
+            "name": "Reel_Base",
+            "parent": "Main"
+        },
+        {
+            "name": "Reel_Frame_Left",
+            "parent": "Reel_Base",
+            "x": 0.5
+        },
+        {
+            "name": "Lantern_Left_Glow",
+            "parent": "Lantern",
+            "x": -0.05,
+            "y": 3.5
+        },
+        {
+            "name": "Lantern_Righ_Glow",
+            "parent": "Lantern",
+            "x": 2207.28,
+            "y": 3.5
+        },
+        {
+            "name": "Reel_Frame_Right",
+            "parent": "Reel_Base",
+            "x": -0.5,
+            "scaleX": -1
+        }
+    ],
+    "slots": [
+        {
+            "name": "Reel_Frame_Pole_Left",
+            "bone": "Reel_Frame_Left",
+            "attachment": "Reel_Frame_Pole_Left"
+        },
+        {
+            "name": "Reel_Frame_Pole_Left2",
+            "bone": "Reel_Frame_Right",
+            "attachment": "Reel_Frame_Pole_Left"
+        },
+        {
+            "name": "Reel_Frame_Base_Left",
+            "bone": "Reel_Frame_Left",
+            "attachment": "Reel_Frame_Base_Left"
+        },
+        {
+            "name": "Reel_Frame_Base_Left2",
+            "bone": "Reel_Frame_Right",
+            "attachment": "Reel_Frame_Base_Left"
+        },
+        {
+            "name": "Reel_Frame_Top_Left",
+            "bone": "Reel_Frame_Left",
+            "attachment": "Reel_Frame_Top_Left"
+        },
+        {
+            "name": "Reel_Frame_Top_Left2",
+            "bone": "Reel_Frame_Right",
+            "attachment": "Reel_Frame_Top_Left"
+        },
+        {
+            "name": "Lantern2",
+            "bone": "Lantern_Left_Glow",
+            "attachment": "Lantern_Glow",
+            "blend": "additive"
+        },
+        {
+            "name": "Lantern3",
+            "bone": "Lantern_Righ_Glow",
+            "attachment": "Lantern_Glow",
+            "blend": "additive"
+        }
+    ],
+    "skins": {
+        "default": {},
+        "Base": {
+            "Lantern2": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Lantern3": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Reel_Frame_Base_Left": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Base_Left2": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Pole_Left": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Pole_Left2": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Top_Left": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            },
+            "Reel_Frame_Top_Left2": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            }
+        },
+        "ExtraReel_Mask": {
+            "Lantern2": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Lantern3": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Reel_Frame_Base_Left": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Base_Left2": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Pole_Left": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Pole_Left2": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Top_Left": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            },
+            "Reel_Frame_Top_Left2": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            }
+        },
+        "FS": {
+            "Lantern2": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Lantern3": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Reel_Frame_Base_Left": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Base_Left2": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Pole_Left": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Pole_Left2": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Top_Left": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            },
+            "Reel_Frame_Top_Left2": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            }
+        },
+        "ReelGLowMask": {
+            "Lantern2": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Lantern3": {
+                "Lantern_Glow": {
+                    "y": -0.04,
+                    "width": 300,
+                    "height": 584
+                }
+            },
+            "Reel_Frame_Base_Left": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Base_Left2": {
+                "Reel_Frame_Base_Left": {
+                    "x": -592,
+                    "y": -752,
+                    "width": 1264,
+                    "height": 383
+                }
+            },
+            "Reel_Frame_Pole_Left": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Pole_Left2": {
+                "Reel_Frame_Pole_Left": {
+                    "x": -992,
+                    "y": -104,
+                    "width": 114,
+                    "height": 1098
+                }
+            },
+            "Reel_Frame_Top_Left": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            },
+            "Reel_Frame_Top_Left2": {
+                "Reel_Frame_Top_Left": {
+                    "x": -514.33,
+                    "y": 515.21,
+                    "width": 1418,
+                    "height": 653
+                }
+            }
+        }
+    },
+    "animations": {
+        "Collapse": {},
+        "Construct": {},
+        "FSGlow": {},
+        "FSGlow2": {},
+        "FSGlow2Refrash": {},
+        "FSGlow3": {},
+        "FSGlow3Refrash": {},
+        "FSGlowBinWin": {},
+        "ReelLightingGlow": {},
+        "Reels": {
+            "slots": {
+                "Lantern2": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Lantern3": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
